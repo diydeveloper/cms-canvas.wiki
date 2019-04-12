@@ -24,7 +24,7 @@
 * [entry](/diyphpdeveloper/cms-canvas/wiki/entry)
 * [navigation](/diyphpdeveloper/cms-canvas/wiki/navigation)
 * [breadcrumb](/diyphpdeveloper/cms-canvas/wiki/breadcrumb)
-* is_home_page
+* [is_home_page](/diyphpdeveloper/cms-canvas/wiki/is_home_page)
 * thumbnail
 * url
 
