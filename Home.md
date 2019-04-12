@@ -1,5 +1,5 @@
 # INSTALLATION
-* Installation Instructions
+* [Installation Instructions](/diyphpdeveloper/cms-canvas/wiki/Installation)
 * Server Requirements
 # BASIC INFO
 * Getting Started
