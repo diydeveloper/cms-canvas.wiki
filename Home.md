@@ -22,7 +22,7 @@
 * [entries](/diyphpdeveloper/cms-canvas/wiki/entries)
 * [entry_first](/diyphpdeveloper/cms-canvas/wiki/entry_first)
 * [entry](/diyphpdeveloper/cms-canvas/wiki/entry)
-* navigation
+* [navigation](/diyphpdeveloper/cms-canvas/wiki/navigation)
 * breadcrumb
 * is_home_page
 * thumbnail
