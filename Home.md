@@ -1,13 +1,13 @@
-# INSTALLATION
+## INSTALLATION
 * [Installation Instructions](/diyphpdeveloper/cms-canvas/wiki/Installation)
 * [Server Requirements](/diyphpdeveloper/cms-canvas/wiki/Server-Requirements)
-# BASIC INFO
+## BASIC INFO
 * [Getting Started](/diyphpdeveloper/cms-canvas/wiki/Getting-Started)
 * [Themes](/diyphpdeveloper/cms-canvas/wiki/Themes)
 * [Multilingual Setup](/diyphpdeveloper/cms-canvas/wiki/Multilingual-Setup)
 * [License Agreement](/diyphpdeveloper/cms-canvas/wiki/License-Agreement)
 * Change Log
-# THEME FUNCTIONS
+## THEME FUNCTIONS
 * theme_head
 * theme_footer
 * theme_asset
@@ -18,7 +18,7 @@
 * theme_meta_title
 * theme_meta_description
 * theme_meta_keywords
-# CONTENT FUNCTIONS
+## CONTENT FUNCTIONS
 * entries
 * entry_first
 * entry
