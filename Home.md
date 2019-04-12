@@ -4,7 +4,7 @@
 # BASIC INFO
 * [Getting Started](/diyphpdeveloper/cms-canvas/wiki/Getting-Started)
 * [Themes](/diyphpdeveloper/cms-canvas/wiki/Themes)
-* Multilingual Setup
+* [Multilingual Setup](/diyphpdeveloper/cms-canvas/wiki/Multilingual-Setup)
 * Licence Agreement
 * Change Log
 # THEME FUNCTIONS
