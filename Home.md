@@ -9,7 +9,7 @@
 * [Change Log](/diyphpdeveloper/cms-canvas/wiki/Change-Log)
 ## THEME FUNCTIONS
 * [theme_head](/diyphpdeveloper/cms-canvas/wiki/theme_head)
-* [theme_footer](/diyphpdeveloper/cms-canvas/wiki/theme_footer)
+* [theme_footer](/diyphpdeveloper/cms-canvas/wiki/Theme-Footer)
 * [theme_asset](/diyphpdeveloper/cms-canvas/wiki/theme_asset)
 * [theme_metadata](/diyphpdeveloper/cms-canvas/wiki/theme_metadata)
 * [theme_javascripts](/diyphpdeveloper/cms-canvas/wiki/theme_javascripts)
