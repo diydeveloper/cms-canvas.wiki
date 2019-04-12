@@ -19,7 +19,7 @@
 * theme_meta_description
 * theme_meta_keywords
 ## CONTENT FUNCTIONS
-* entries
+* [entries](/diyphpdeveloper/cms-canvas/wiki/Entries)
 * entry_first
 * entry
 * navigation
