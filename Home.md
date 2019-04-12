@@ -1,0 +1,30 @@
+# INSTALLATION
+* Installation Instructions
+* Server Requirements
+# BASIC INFO
+* Getting Started
+* Themes
+* Multilingual Setup
+* Licence Agreement
+* Change Log
+# THEME FUNCTIONS
+* theme_head
+* theme_footer
+* theme_asset
+* theme_metadata
+* theme_javascripts
+* theme_stylesheets
+* theme_analytics
+* theme_meta_title
+* theme_meta_description
+* theme_meta_keywords
+# CONTENT FUNCTIONS
+* entries
+* entry_first
+* entry
+* navigation
+* breadcrumb
+* is_home_page
+* thumbnail
+* url
+
