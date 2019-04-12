@@ -8,7 +8,7 @@
 * [License Agreement](/diyphpdeveloper/cms-canvas/wiki/License-Agreement)
 * [Change Log](/diyphpdeveloper/cms-canvas/wiki/Change-Log)
 ## THEME FUNCTIONS
-* theme_head
+* [theme_head](/diyphpdeveloper/cms-canvas/wiki/theme_head)
 * theme_footer
 * theme_asset
 * theme_metadata
