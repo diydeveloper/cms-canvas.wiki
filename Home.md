@@ -3,7 +3,7 @@
 * [Server Requirements](/diyphpdeveloper/cms-canvas/wiki/Server-Requirements)
 # BASIC INFO
 * [Getting Started](/diyphpdeveloper/cms-canvas/wiki/Getting-Started)
-* Themes
+* [Themes](/diyphpdeveloper/cms-canvas/wiki/Themes)
 * Multilingual Setup
 * Licence Agreement
 * Change Log
