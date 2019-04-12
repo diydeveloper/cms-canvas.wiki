@@ -9,15 +9,15 @@
 * [Change Log](/diyphpdeveloper/cms-canvas/wiki/Change-Log)
 ## THEME FUNCTIONS
 * [theme_head](/diyphpdeveloper/cms-canvas/wiki/theme_head)
-* theme_footer
-* theme_asset
-* theme_metadata
-* theme_javascripts
-* theme_stylesheets
-* theme_analytics
-* theme_meta_title
-* theme_meta_description
-* theme_meta_keywords
+* [theme_footer](/diyphpdeveloper/cms-canvas/wiki/theme_footer)
+* [theme_asset](/diyphpdeveloper/cms-canvas/wiki/theme_asset)
+* [theme_metadata](/diyphpdeveloper/cms-canvas/wiki/theme_metadata)
+* [theme_javascripts](/diyphpdeveloper/cms-canvas/wiki/theme_javascripts)
+* [theme_stylesheets](/diyphpdeveloper/cms-canvas/wiki/theme_stylesheets)
+* [theme_analytics](/diyphpdeveloper/cms-canvas/wiki/theme_analytics)
+* [theme_meta_title](/diyphpdeveloper/cms-canvas/wiki/theme_meta_title)
+* [theme_meta_description](/diyphpdeveloper/cms-canvas/wiki/theme_meta_description)
+* [theme_meta_keywords](/diyphpdeveloper/cms-canvas/wiki/theme_meta_keywords)
 ## CONTENT FUNCTIONS
 * [entries](/diyphpdeveloper/cms-canvas/wiki/entries)
 * [entry_first](/diyphpdeveloper/cms-canvas/wiki/entry_first)
