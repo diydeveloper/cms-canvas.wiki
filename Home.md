@@ -2,7 +2,7 @@
 * [Installation Instructions](/diyphpdeveloper/cms-canvas/wiki/Installation)
 * [Server Requirements](/diyphpdeveloper/cms-canvas/wiki/Server-Requirements)
 # BASIC INFO
-* Getting Started
+* [Getting Started](/diyphpdeveloper/cms-canvas/wiki/Getting-Started)
 * Themes
 * Multilingual Setup
 * Licence Agreement
