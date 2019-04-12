@@ -19,8 +19,8 @@
 * theme_meta_description
 * theme_meta_keywords
 ## CONTENT FUNCTIONS
-* [entries](/diyphpdeveloper/cms-canvas/wiki/Entries)
-* entry_first
+* [entries](/diyphpdeveloper/cms-canvas/wiki/entries)
+* [entry_first](/diyphpdeveloper/cms-canvas/wiki/entry_first)
 * entry
 * navigation
 * breadcrumb
