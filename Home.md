@@ -21,7 +21,7 @@
 ## CONTENT FUNCTIONS
 * [entries](/diyphpdeveloper/cms-canvas/wiki/entries)
 * [entry_first](/diyphpdeveloper/cms-canvas/wiki/entry_first)
-* entry
+* [entry](/diyphpdeveloper/cms-canvas/wiki/entry)
 * navigation
 * breadcrumb
 * is_home_page
