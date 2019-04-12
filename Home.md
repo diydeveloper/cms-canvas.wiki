@@ -5,7 +5,7 @@
 * [Getting Started](/diyphpdeveloper/cms-canvas/wiki/Getting-Started)
 * [Themes](/diyphpdeveloper/cms-canvas/wiki/Themes)
 * [Multilingual Setup](/diyphpdeveloper/cms-canvas/wiki/Multilingual-Setup)
-* Licence Agreement
+* [License Agreement](/diyphpdeveloper/cms-canvas/wiki/License-Agreement)
 * Change Log
 # THEME FUNCTIONS
 * theme_head
