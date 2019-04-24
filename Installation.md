@@ -2,7 +2,7 @@
 ## SERVER REQUIRMENTS
 * PHP 5.5.9
 * MySQL 5.0+
-* Laravel 5.2 or Laravel 5.3
+* Laravel 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, or 5.8
 ## INSTALLING CMS CANVAS
 To install CMS Canvas 2.0 you will need to have a working install of Laravel 5.2 or Laravel 5.3. If you do not already have this see https://laravel.com/docs/5.3
 
